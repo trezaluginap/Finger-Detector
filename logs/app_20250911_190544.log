@@ -1,0 +1,6 @@
+2025-09-11 19:06:01,916 - FingerGestureApp - INFO - Kamera berhasil diinisialisasi.
+2025-09-11 19:06:02,746 - FingerGestureApp - INFO - Komponen berhasil diinisialisasi.
+2025-09-11 19:06:02,751 - FingerGestureApp - INFO - Aplikasi Perkenalan dimulai.
+2025-09-11 19:06:10,353 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 19:06:23,917 - FingerGestureApp - INFO - Membersihkan resources...
+2025-09-11 19:06:24,645 - FingerGestureApp - INFO - Aplikasi ditutup.

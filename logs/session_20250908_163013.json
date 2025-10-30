@@ -1,0 +1,22 @@
+{
+    "session_end": "2025-09-08T16:30:13.397149",
+    "duration_seconds": 148,
+    "stats": {
+        "gestures_detected": 43,
+        "words_formed": 11
+    },
+    "sentences_formed": [
+        "CCCCBB",
+        "CCCHHPC",
+        "CDH",
+        "CCG",
+        "C",
+        "CCCCCHGP",
+        "X ",
+        "CHP",
+        "CCP",
+        "GGPPP",
+        "HP"
+    ],
+    "final_word_buffer": []
+}

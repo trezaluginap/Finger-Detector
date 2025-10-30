@@ -1,0 +1,18 @@
+{
+    "session_end": "2025-09-08T17:09:44.615074",
+    "duration_seconds": 78,
+    "stats": {
+        "gestures_detected": 34,
+        "words_formed": 7
+    },
+    "sentences_formed": [
+        " ",
+        "GGGGH",
+        "XXPCCHX",
+        " ",
+        "CCEEEE",
+        " GG",
+        "WWXPPXPPHXY"
+    ],
+    "final_word_buffer": []
+}

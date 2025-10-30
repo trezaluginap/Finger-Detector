@@ -1,0 +1,31 @@
+{
+  "session_end": "2025-09-08T15:51:05.318961",
+  "duration_seconds": 267,
+  "stats": {
+    "gestures_detected": 46,
+    "words_formed": 0,
+    "session_start": 1757321198.2582386
+  },
+  "sentences_formed": [],
+  "current_word_buffer": [
+    "H",
+    "G",
+    "H",
+    "A",
+    "C",
+    "A",
+    "H",
+    "C",
+    "H",
+    "X",
+    "A",
+    "C",
+    "A",
+    "C",
+    "H",
+    "X",
+    " ",
+    "A",
+    "Q"
+  ]
+}

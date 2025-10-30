@@ -1,0 +1,20 @@
+2025-09-11 18:51:48,465 - FingerGestureApp - INFO - Kamera berhasil diinisialisasi.
+2025-09-11 18:51:50,498 - FingerGestureApp - INFO - Komponen berhasil diinisialisasi.
+2025-09-11 18:51:50,499 - FingerGestureApp - INFO - Aplikasi Perkenalan dimulai.
+2025-09-11 18:52:11,886 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:52:14,921 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:52:15,960 - FingerGestureApp - INFO - Gesture terdeteksi: FIST, Mengucapkan: 'Saya seorang programmer'
+2025-09-11 18:52:19,010 - FingerGestureApp - INFO - Gesture terdeteksi: FIST, Mengucapkan: 'Saya seorang programmer'
+2025-09-11 18:52:19,666 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:52:23,112 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:52:35,238 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:52:56,478 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:52:59,521 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:53:02,578 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:53:05,606 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:53:08,698 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:53:12,354 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:53:19,665 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:53:24,900 - FingerGestureApp - INFO - Gesture terdeteksi: INDEX_UP, Mengucapkan: 'Perkenalkan, nama saya'
+2025-09-11 18:53:34,823 - FingerGestureApp - INFO - Membersihkan resources...
+2025-09-11 18:53:35,401 - FingerGestureApp - INFO - Aplikasi ditutup.

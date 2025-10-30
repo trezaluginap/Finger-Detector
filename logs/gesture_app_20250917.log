@@ -1,0 +1,274 @@
+2025-09-17 10:58:24,843 - __main__ - INFO - ============================================================
+2025-09-17 10:58:24,844 - __main__ - INFO - Starting Gesture Recognition System v2.0
+2025-09-17 10:58:24,844 - __main__ - INFO - ============================================================
+2025-09-17 10:58:24,846 - __main__ - INFO - Checking camera availability...
+2025-09-17 10:58:26,562 - __main__ - INFO - Camera found at index 0
+2025-09-17 10:58:28,796 - app.audio.tts - INFO - Speaker initialized
+2025-09-17 10:58:28,930 - app.detection.hand_tracker - INFO - HandTracker initialized successfully
+2025-09-17 10:58:29,012 - app.ui.ui_manager - INFO - UI Manager initialized
+2025-09-17 10:58:29,057 - app.core.controller - INFO - Controller initialized successfully
+2025-09-17 10:58:29,571 - app.core.controller - INFO - Starting gesture recognition system...
+2025-09-17 10:58:42,975 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:42,976 - app.audio.tts - INFO - Started TTS for: 'Hello, how are you?'
+2025-09-17 10:58:42,977 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:42,978 - app.ui.ui_manager - INFO - Gesture updated: WAVE
+2025-09-17 10:58:42,979 - app.ui.ui_manager - INFO - Action updated: Hello, how are you?
+2025-09-17 10:58:43,123 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:43,233 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:43,348 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:43,452 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:43,563 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:43,654 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:43,763 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:43,864 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:43,958 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:44,070 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:44,071 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:58:44,071 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:44,189 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:44,300 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:44,414 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:44,530 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:44,619 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:44,710 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:44,816 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:58:47,293 - app.audio.tts - INFO - Successfully spoke: 'Hello, how are you?'
+2025-09-17 10:58:49,000 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,001 - app.audio.tts - INFO - Started TTS for: 'Hello, how are you?'
+2025-09-17 10:58:49,002 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:49,003 - app.ui.ui_manager - INFO - Gesture updated: WAVE
+2025-09-17 10:58:49,110 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,207 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,296 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,380 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,474 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,555 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,646 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,738 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,832 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:49,951 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,066 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,067 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:58:50,068 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:50,172 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,256 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,342 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,432 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,537 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,622 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,744 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,833 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:50,925 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:51,029 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:51,124 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:51,125 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:58:51,125 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:51,264 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:58:51,652 - app.audio.tts - INFO - Successfully spoke: 'Hello, how are you?'
+2025-09-17 10:58:51,841 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:51,842 - app.ui.ui_manager - INFO - Gesture updated: WAVE
+2025-09-17 10:58:51,940 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:58:52,146 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:52,148 - app.audio.tts - INFO - Started TTS for: 'Hello, how are you?'
+2025-09-17 10:58:52,149 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:52,150 - app.ui.ui_manager - INFO - Gesture updated: WAVE
+2025-09-17 10:58:52,288 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:52,394 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:52,487 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:52,581 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:52,674 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:52,764 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:52,853 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:52,940 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,035 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,118 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,241 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,241 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:58:53,242 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:53,346 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,427 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,520 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,611 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,741 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,825 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:53,917 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:54,025 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:54,137 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:54,250 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:54,251 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:58:54,252 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:54,358 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:54,453 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:54,547 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:54,650 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:54,764 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:54,835 - app.audio.tts - INFO - Successfully spoke: 'Hello, how are you?'
+2025-09-17 10:58:54,885 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,004 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,100 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,188 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,276 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,278 - app.audio.tts - INFO - Started TTS for: 'Hello, how are you?'
+2025-09-17 10:58:55,278 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:55,385 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,482 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,579 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,682 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,790 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:55,899 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:56,026 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:56,139 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:56,242 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:56,344 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:56,344 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:58:56,345 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:56,441 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:56,566 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:56,689 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:56,805 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:56,920 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:57,038 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:57,161 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:57,275 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:57,386 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:57,387 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:58:57,388 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:58:57,505 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:57,615 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:57,711 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:57,799 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:58:57,898 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:58:57,919 - app.audio.tts - INFO - Successfully spoke: 'Hello, how are you?'
+2025-09-17 10:58:58,455 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:58,458 - app.audio.tts - INFO - Started TTS for: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:58,459 - app.core.controller - INFO - Gesture 'POINT_UP' executed with action: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:58,461 - app.ui.ui_manager - INFO - Gesture updated: POINT_UP
+2025-09-17 10:58:58,463 - app.ui.ui_manager - INFO - Action updated: allow me to introduce myself, my name is Treza Lugina Pamungkas
+2025-09-17 10:58:58,602 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:58,700 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:58,814 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:58,907 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:58,996 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,091 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,177 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,273 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,388 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,503 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,504 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:58:59,504 - app.core.controller - INFO - Gesture 'POINT_UP' executed with action: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,630 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,744 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,836 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:58:59,936 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:00,039 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:00,130 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:00,211 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:00,303 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:00,408 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:00,523 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:00,524 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:59:00,525 - app.core.controller - INFO - Gesture 'POINT_UP' executed with action: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:00,621 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:59:04,185 - app.audio.tts - INFO - Successfully spoke: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:06,854 - app.detection.gesture_map - INFO - Gesture 'THUMBS_UP' mapped to: 'Good Job!'
+2025-09-17 10:59:06,935 - app.audio.tts - INFO - Started TTS for: 'Good Job!'
+2025-09-17 10:59:06,952 - app.core.controller - INFO - Gesture 'THUMBS_UP' executed with action: 'Good Job!'
+2025-09-17 10:59:06,960 - app.ui.ui_manager - INFO - Gesture updated: THUMBS_UP
+2025-09-17 10:59:06,963 - app.ui.ui_manager - INFO - Action updated: Good Job!
+2025-09-17 10:59:07,414 - app.detection.gesture_map - INFO - Gesture 'THUMBS_UP' mapped to: 'Good Job!'
+2025-09-17 10:59:07,530 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:59:07,532 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:59:07,532 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:59:07,533 - app.ui.ui_manager - INFO - Gesture updated: WAVE
+2025-09-17 10:59:07,533 - app.ui.ui_manager - INFO - Action updated: Hello, how are you?
+2025-09-17 10:59:07,683 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:59:08,451 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:08,533 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:59:08,649 - app.core.controller - INFO - Gesture 'PEACE' executed with action: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:08,650 - app.ui.ui_manager - INFO - Gesture updated: PEACE
+2025-09-17 10:59:08,650 - app.ui.ui_manager - INFO - Action updated: My Hobby Is Sleeping In My Bed
+2025-09-17 10:59:08,789 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:59:08,935 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:08,942 - app.ui.ui_manager - INFO - Gesture updated: PEACE
+2025-09-17 10:59:09,092 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:59:09,096 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:59:09,098 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:59:09,108 - app.ui.ui_manager - INFO - Gesture updated: WAVE
+2025-09-17 10:59:09,125 - app.ui.ui_manager - INFO - Action updated: Hello, how are you?
+2025-09-17 10:59:09,240 - app.audio.tts - INFO - Successfully spoke: 'Good Job!'
+2025-09-17 10:59:09,269 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:59:09,623 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:59:09,624 - app.ui.ui_manager - INFO - Gesture updated: WAVE
+2025-09-17 10:59:09,743 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:59:09,869 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:59:09,988 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:59:10,103 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:59:10,104 - app.audio.tts - INFO - Started TTS for: 'Hello, how are you?'
+2025-09-17 10:59:10,105 - app.core.controller - INFO - Gesture 'WAVE' executed with action: 'Hello, how are you?'
+2025-09-17 10:59:10,230 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:59:10,346 - app.detection.gesture_map - INFO - Gesture 'WAVE' mapped to: 'Hello, how are you?'
+2025-09-17 10:59:10,466 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:59:11,126 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:11,127 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:59:11,127 - app.core.controller - INFO - Gesture 'PEACE' executed with action: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:11,128 - app.ui.ui_manager - INFO - Gesture updated: PEACE
+2025-09-17 10:59:11,128 - app.ui.ui_manager - INFO - Action updated: My Hobby Is Sleeping In My Bed
+2025-09-17 10:59:11,260 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:11,375 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:11,490 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:11,600 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:11,691 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:11,796 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:59:12,825 - app.audio.tts - INFO - Successfully spoke: 'Hello, how are you?'
+2025-09-17 10:59:24,117 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:24,118 - app.audio.tts - INFO - Started TTS for: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:24,118 - app.core.controller - INFO - Gesture 'PEACE' executed with action: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:24,119 - app.ui.ui_manager - INFO - Gesture updated: PEACE
+2025-09-17 10:59:24,236 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:24,334 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:24,478 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:24,586 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:24,697 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:24,807 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:24,917 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:25,035 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:25,144 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:25,145 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:59:25,145 - app.core.controller - INFO - Gesture 'PEACE' executed with action: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:25,235 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:25,329 - app.detection.gesture_map - INFO - Gesture 'PEACE' mapped to: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:25,427 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:59:27,203 - app.audio.tts - INFO - Successfully spoke: 'My Hobby Is Sleeping In My Bed'
+2025-09-17 10:59:32,527 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:32,528 - app.audio.tts - INFO - Started TTS for: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:32,529 - app.core.controller - INFO - Gesture 'POINT_UP' executed with action: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:32,529 - app.ui.ui_manager - INFO - Gesture updated: POINT_UP
+2025-09-17 10:59:32,530 - app.ui.ui_manager - INFO - Action updated: allow me to introduce myself, my name is Treza Lugina Pamungkas
+2025-09-17 10:59:32,657 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:32,750 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:32,847 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:32,946 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:33,027 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:33,160 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:33,236 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:33,369 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:33,445 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:33,528 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:33,529 - app.audio.tts - INFO - TTS sedang berbicara, request baru dilewati
+2025-09-17 10:59:33,529 - app.core.controller - INFO - Gesture 'POINT_UP' executed with action: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:33,637 - app.detection.gesture_map - INFO - Gesture 'POINT_UP' mapped to: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:33,781 - app.ui.ui_manager - INFO - Gesture updated: None
+2025-09-17 10:59:38,157 - app.audio.tts - INFO - Successfully spoke: 'allow me to introduce myself, my name is Treza Lugina Pamungkas'
+2025-09-17 10:59:38,913 - app.core.controller - INFO - ESC pressed, exiting...
+2025-09-17 10:59:38,914 - app.core.controller - INFO - Cleaning up resources...
+2025-09-17 10:59:38,915 - app.core.controller - INFO - Session stats - Frames: 654, Time: 69.9s, Avg FPS: 9.4
+2025-09-17 10:59:38,915 - app.audio.tts - INFO - TTS force-stopped
+2025-09-17 10:59:38,981 - app.ui.ui_manager - INFO - UI cleaned up
+2025-09-17 10:59:39,155 - app.core.controller - INFO - Cleanup completed successfully
+2025-09-17 10:59:39,669 - __main__ - INFO - Application terminated successfully
+2025-09-17 10:59:39,671 - app.core.controller - INFO - Cleaning up resources...
+2025-09-17 10:59:39,672 - app.core.controller - INFO - Session stats - Frames: 654, Time: 70.6s, Avg FPS: 9.3
+2025-09-17 10:59:39,673 - app.audio.tts - INFO - TTS force-stopped
+2025-09-17 10:59:39,674 - app.ui.ui_manager - INFO - UI cleaned up
+2025-09-17 10:59:39,675 - app.core.controller - INFO - Cleanup completed successfully
+2025-09-17 10:59:39,714 - app.detection.hand_tracker - INFO - HandTracker resources cleaned up

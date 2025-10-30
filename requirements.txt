@@ -1,0 +1,16 @@
+# requirements.txt
+# Dependencies untuk Gesture Recognition System v2.0
+
+# Computer Vision
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+
+# Audio/Speech
+pyttsx3>=2.90
+
+# Data Processing
+numpy>=1.24.0
+
+# Development & Debugging (Optional)
+# matplotlib>=3.7.0
+# pillow>=10.0.0

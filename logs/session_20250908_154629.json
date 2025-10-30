@@ -1,0 +1,17 @@
+{
+  "session_end": "2025-09-08T15:46:29.787073",
+  "duration_seconds": 361,
+  "stats": {
+    "gestures_detected": 118,
+    "words_formed": 2,
+    "session_start": 1757320827.9242976
+  },
+  "sentences_formed": [
+    "ACHGCP",
+    "ACGABADG"
+  ],
+  "current_word_buffer": [
+    "D",
+    "H"
+  ]
+}
